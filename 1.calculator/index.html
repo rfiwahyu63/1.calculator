@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div
+      class="w-90 h-100 mx-auto bg-gray-200 border border-gray-300 rounded-xl p-6 mt-8 shadow-[4px_2px_5px_rgba(0,0,0,0.5)]"
+    >
+      <input
+        class="w-full h-15 text-right letter-spacing text-3xl pr-3 bg-gray-50 text-black rounded-lg shadow-[inset_0px_0px_4px_rgba(0,0,0,0.5)] my-5"
+        type="text"
+        id="display"
+        readonly
+      />
+
+      <div class="grid grid-cols-4 text-black font-bold my-7 ml-3 gap-4">
+        <button
+          class="bg-red-800 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="clearAll"
+        >
+          C
+        </button>
+        <button
+          class="bg-red-500 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="clear"
+        >
+          DEL
+        </button>
+        <button
+          class="bg-sky-400 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="operator"
+        >
+          /
+        </button>
+        <button
+          class="bg-sky-400 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="operator"
+        >
+          *
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="number"
+        >
+          7
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray] cursor-pointer"
+          class="number"
+        >
+          8
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="number"
+        >
+          9
+        </button>
+        <button
+          class="bg-sky-400 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="operator"
+        >
+          -
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="number"
+        >
+          4
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="number"
+        >
+          5
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="number"
+        >
+          6
+        </button>
+        <button
+          class="bg-sky-400 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="operator"
+        >
+          +
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="number"
+        >
+          1
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="number"
+        >
+          2
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="number"
+        >
+          3
+        </button>
+        <button
+          class="bg-green-500 rounded-sm w-12   hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer row-span-2"
+          class="equals"
+        >
+          =
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="number"
+        >
+          0
+        </button>
+        <button
+          class="bg-gray-50 rounded-sm w-12 h-7  hover:bg-stone-400 shadow-[1px_3px_2px_gray]  cursor-pointer"
+          class="number"
+        >
+          .
+        </button>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
